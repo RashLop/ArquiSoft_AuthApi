@@ -34,5 +34,3 @@ desktop.ini
 # NuGet
 *.nupkg
 packages/
-
-Controllers/AuthController.cs
